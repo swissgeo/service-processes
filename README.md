@@ -15,7 +15,7 @@ This service uses the [FastAPI](https://fastapi.tiangolo.com/) framework.
 
 Prerequisites on host for development and build:
 
-- python version 3.14
+- python version 3.15
 - uv
 - docker and docker compose
 

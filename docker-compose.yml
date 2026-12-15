@@ -22,7 +22,7 @@ services:
   # Single container Airflow (SQLite, all components) to trigger DAG runs locally, see README.
   # Only started with the "airflow" profile (make start-airflow), as it is heavy and slow to start.
   airflow:
-    image: apache/airflow:3.3.2 # keep in sync with the cluster
+    image: apache/airflow:3.4.1 # keep in sync with the cluster
     profiles: [airflow]
     # The simple auth manager opens the passwords file for writing, so it can't be mounted (read-only
     # or owned by the host user). Write it inside the container instead: user service, password local
